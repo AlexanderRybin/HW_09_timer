@@ -1,0 +1,32 @@
+{
+    "configurations": [
+        {
+            "name": "Linux Kernel Module",
+            "includePath": [
+                "/usr/src/linux-headers-7.0.3/include/**",
+                "/usr/src/linux-headers-7.0.3/arch/x86/include/**",
+                "/usr/src/linux-headers-7.0.3/include/generated/**",
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "__KERNEL__",
+                "MODULE"
+            ],
+            "compilerPath": "/usr/bin/gcc",
+            "compilerArgs": [
+                "-nostdinc",
+                "-isystem",
+                "/usr/lib/gcc/x86_64-linux-gnu/12/include"
+            ],
+            "cStandard": "c11",
+            "intelliSenseMode": "linux-gcc-x64",
+            "browse": {
+                "path": [
+                    "/usr/src/linux-headers-7.0.3/include/**"
+                ],
+                "limitSymbolsToIncludedHeaders": false
+            }
+        }
+    ],
+    "version": 4
+}
